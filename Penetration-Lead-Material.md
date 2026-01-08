@@ -1,0 +1,1 @@
+The Penetration Testing Lead organizes ethical hacking exercises to find security flaws
